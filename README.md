@@ -34,5 +34,5 @@ An end-to-end Deep Learning application that recognizes human emotions from spee
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/Speech-Emotion-Recognition.git](https://github.com/YOUR_USERNAME/Speech-Emotion-Recognition.git)
+   git clone [https://github.com/YOUR_USERNAME/Speech-Emotion-Recognition.git](https://github.com/rachit-88/Speech-Emotion-Recognition.git)
    cd Speech-Emotion-Recognition
